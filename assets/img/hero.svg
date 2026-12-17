@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a4148"/>
+      <stop offset="100%" stop-color="#262b31"/>
+    </linearGradient>
+    <linearGradient id="zink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a939c"/>
+      <stop offset="50%" stop-color="#6b7480"/>
+      <stop offset="100%" stop-color="#4a525c"/>
+    </linearGradient>
+    <linearGradient id="koper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d49a6a"/>
+      <stop offset="50%" stop-color="#b87333"/>
+      <stop offset="100%" stop-color="#8a5520"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Dak -->
+  <polygon points="100,280 400,120 700,280" fill="#1e2226"/>
+  <polygon points="130,280 400,140 670,280" fill="#2e343b"/>
+  <!-- Zinken dakgoot -->
+  <path d="M 140 285 Q 400 175 660 285 L 660 310 Q 400 200 140 310 Z" fill="url(#zink)" stroke="#3a4148" stroke-width="2"/>
+  <!-- Koperen afvoerbuis -->
+  <rect x="640" y="290" width="22" height="220" rx="4" fill="url(#koper)"/>
+  <rect x="635" y="285" width="32" height="12" rx="4" fill="url(#koper)"/>
+  <!-- Muur -->
+  <rect x="100" y="310" width="600" height="290" fill="#d8d5cf"/>
+  <!-- Ramen -->
+  <rect x="180" y="360" width="120" height="140" rx="4" fill="#3a4148"/>
+  <rect x="500" y="360" width="120" height="140" rx="4" fill="#3a4148"/>
+  <!-- Deur -->
+  <rect x="350" y="380" width="100" height="220" rx="4" fill="#262b31"/>
+  <!-- Tekst -->
+  <text x="400" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#6b7480" font-weight="bold">ZINK · KOPER · LOOD</text>
+</svg>

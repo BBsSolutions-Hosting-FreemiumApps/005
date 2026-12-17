@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8e8e4"/>
+      <stop offset="100%" stop-color="#d5d5d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <!-- Silhouet -->
+  <circle cx="300" cy="280" r="90" fill="#3a4148"/>
+  <path d="M 180 750 L 180 520 Q 180 420 300 420 Q 420 420 420 520 L 420 750 Z" fill="#3a4148"/>
+  <!-- Gereedschap icoon -->
+  <g transform="translate(240, 560)">
+    <rect x="0" y="0" width="120" height="14" rx="4" fill="#b87333"/>
+    <rect x="50" y="14" width="20" height="80" rx="4" fill="#8a5520"/>
+  </g>
+  <text x="300" y="710" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#6b7480">Stijn Verstraete</text>
+</svg>
